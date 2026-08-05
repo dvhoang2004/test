@@ -8,8 +8,8 @@ nav {
 }
 
 .logo-bg {
-  width: 48px;
-  height: 48px;
+  /* width: 48px;
+  height: 48px; */
   border-radius: 50%;
   background-color: #bffb4f;
 
@@ -21,8 +21,8 @@ nav {
 }
 
 .logo {
-  width: 25px;
-  height: 27px;
+  /* width: 25px;
+  height: 27px; */
   object-fit: contain;
   display: block;
 }
@@ -198,17 +198,15 @@ nav {
   }
 
   .logo-bg {
-    width: clamp(36px, 4vw, 48px);
-    height: clamp(36px, 4vw, 48px);
+    width: clamp(36px, 4vw, 48px) !important;
+    height: clamp(36px, 4vw, 48px) !important;
   }
-
   .logo {
-    width: clamp(18px, 2vw, 25px);
-    height: clamp(20px, 2.2vw, 27px);
+    width: clamp(18px, 2vw, 25px) !important;
+    height: clamp(20px, 2.2vw, 27px) !important;
   }
-
   .name {
-    font-size: clamp(16px, 2vw, 20px);
+    font-size: clamp(16px, 2vw, 20px) !important;
     margin-left: clamp(4px, 1vw, 8px);
   }
 

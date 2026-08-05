@@ -1,0 +1,130 @@
+.hero-inner-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+
+  padding: clamp(80px, 10vw, 147px) clamp(40px, 6vw, 86px);
+}
+
+.hero-logo-custom {
+  padding: 0 !important;
+}
+
+.hero-title {
+  max-width: 45%;
+  padding-top: 12px;
+  color: #2d2f33;
+  font-weight: 800;
+  line-height: 1.2;
+
+  font-size: clamp(30px, 3.5vw, 50px);
+}
+
+.hero-text {
+  max-width: 40%;
+  color: #2d2f33;
+  font-weight: 400;
+  line-height: 1.5;
+
+  padding: clamp(16px, 2vw, 24px) 0;
+  font-size: clamp(14px, 1.1vw, 16px);
+}
+
+.hero-btn {
+  font-weight: 700;
+  text-decoration: none;
+  color: white;
+  background-color: #2d2f33;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 100px;
+  white-space: nowrap;
+
+  font-size: clamp(16px, 1.4vw, 20px);
+  padding: clamp(12px, 1.2vw, 14px) clamp(24px, 2vw, 28px);
+  transition: background-color 0.2s ease;
+}
+
+.hero-btn-arrow {
+  width: clamp(14px, 1.2vw, 20px);
+  height: clamp(14px, 1.2vw, 20px);
+}
+
+.hero-btn:hover {
+  background-color: #2d2f33df;
+}
+
+@media (max-width: 1000px) {
+  .hero-inner-content {
+    padding: clamp(40px, 8vw, 80px) clamp(30px, 5vw, 40px);
+  }
+
+  .hero-title {
+    max-width: 50%;
+    font-size: clamp(30px, 0.8vw, 50px);
+  }
+
+  .hero-text {
+    max-width: 45%;
+    font-size: 10px;
+    padding: 12px 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero-inner-content {
+    position: relative;
+    width: 100%;
+    height: auto;
+
+    background-color: #fcfcf9;
+
+    padding: 16px 24px 24px 24px;
+    border-radius: 0 0 12px 12px;
+    box-sizing: border-box;
+  }
+
+  .hero-logo-custom {
+    margin-bottom: 12px;
+  }
+
+  .hero-title {
+    max-width: 100%;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 40px;
+    color: #2d2f33;
+    margin-bottom: 16px;
+    padding-top: 0;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #2d2f33;
+    padding: 0;
+    margin-bottom: 16px;
+  }
+
+  .hero-btn {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 24px;
+    border-radius: 100px;
+    gap: 8px;
+  }
+
+  .hero-btn-arrow {
+    width: 16px;
+    height: 16px;
+  }
+}

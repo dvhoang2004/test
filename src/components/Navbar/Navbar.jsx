@@ -9,7 +9,7 @@ import {
 } from "react-icons/lu";
 
 import "./Navbar.css";
-import Logo from "../../assets/logo.png";
+import BrandLogo from "../BrandLogo/BrandLogo";
 import NavDropDown from "./NavDropDown";
 import MobileMenu from "./MobileMenu";
 
@@ -21,12 +21,7 @@ const Navbar = () => {
 
   return (
     <nav className="align-center navbar">
-      <div className="brand-logo align-center">
-        <div className="logo-bg">
-          <img src={Logo} alt="Logo" className="logo" />
-        </div>
-        <h1 className="name">table</h1>
-      </div>
+      <BrandLogo />
 
       <div className="nav-links align-center">
         <div className="link-list align-center">
