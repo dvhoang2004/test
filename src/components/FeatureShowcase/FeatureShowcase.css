@@ -59,7 +59,7 @@
   padding: clamp(70px, 12vw, 100px) clamp(20px, 5vw, 60px)
     clamp(32px, 6vw, 60px);
   box-sizing: border-box;
-  margin-top: clamp(24px, 4vw, 40px);
+  margin: clamp(24px, 4vw, 40px) clamp(70px, 2vw, 86px) clamp(100px, 4vw, 136px);
 }
 
 /* Desktop feature tabs */
@@ -378,11 +378,16 @@
     font-size: 24px;
   }
 
+  .mobile-dropdown,
   .mobile-only-block,
   .showcase-title-row .mobile-only-block {
     display: flex !important;
     align-items: stretch;
     gap: 16px;
     margin-bottom: 24px;
+  }
+
+  .dropdown-list-wrapper {
+    display: flex !important;
   }
 }
