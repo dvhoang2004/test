@@ -114,8 +114,9 @@
 
 /* Mobile dropdown (shared look, layout only) */
 .mobile-dropdown,
-.mobile-only-block {
-  display: none;
+.mobile-only-block,
+.showcase-title-row .mobile-only-block {
+  display: none !important;
 }
 
 .dropdown-trigger {
@@ -345,7 +346,6 @@
   }
 
   .mobile-only-block {
-    display: flex;
     align-items: stretch;
     gap: 16px;
     margin-bottom: 24px;
@@ -376,5 +376,13 @@
 
   .showcase-title {
     font-size: 24px;
+  }
+
+  .mobile-only-block,
+  .showcase-title-row .mobile-only-block {
+    display: flex !important;
+    align-items: stretch;
+    gap: 16px;
+    margin-bottom: 24px;
   }
 }
